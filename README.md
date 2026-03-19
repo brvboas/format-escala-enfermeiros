@@ -1,9 +1,9 @@
 # Processador de Escala Mensal 📋
 
-Este projeto automatiza a extração e formatação de escalas de serviço a partir de arquivos CSV, gerando planilhas Excel profissionais e oferecendo uma interface web.
+Este projeto simples foi feito para automatizar a extração e formatação de escalas de serviço para uma empresa específica a partir de arquivos CSV, gerando planilhas Excel e oferecendo uma interface web. Foi anexado ao repositório para compartilhamento.
 
 ## 👤 Autor
-**Bruno VBC**
+**Bruno Villas Boas**
 
 ---
 
